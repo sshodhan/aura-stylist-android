@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura Stylist</string>
+
+    <!-- Error messages -->
+    <string name="error_no_internet">No internet connection. Please check your network settings.</string>
+    <string name="error_page_load_failed">Failed to load page. Please try again.</string>
+    <string name="error_generic">Something went wrong. Please try again later.</string>
+
+    <!-- Permission messages -->
+    <string name="permission_camera_rationale">Aura Stylist needs camera access to help you visualize outfits with your photos.</string>
+    <string name="permission_microphone_rationale">Aura Stylist needs microphone access for voice consultation features.</string>
+    <string name="permission_location_rationale">Aura Stylist needs location access to provide weather-based styling recommendations and nearby stores.</string>
+    <string name="permission_storage_rationale">Aura Stylist needs storage access to save your outfit photos.</string>
+    <string name="permission_denied_title">Permission Required</string>
+    <string name="permission_denied_message">This feature requires permission to work. Please grant the permission in Settings.</string>
+    <string name="permission_go_to_settings">Go to Settings</string>
+    <string name="permission_cancel">Cancel</string>
+
+    <!-- WebView messages -->
+    <string name="webview_loading">Loading Aura Stylist…</string>
+    <string name="webview_reload">Reload</string>
+    <string name="webview_exit_confirmation">Are you sure you want to exit?</string>
+    <string name="webview_yes">Yes</string>
+    <string name="webview_no">No</string>
+
+    <!-- Splash screen -->
+    <string name="splash_tagline">Your AI Fashion Assistant</string>
+</resources>

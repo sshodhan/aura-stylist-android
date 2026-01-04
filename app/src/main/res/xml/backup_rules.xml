@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include all app data -->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="." />
+
+    <!-- Exclude sensitive data -->
+    <exclude domain="sharedpref" path="sensitive_prefs.xml" />
+</full-backup-content>

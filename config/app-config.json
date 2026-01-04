@@ -1,0 +1,37 @@
+{
+  "appName": "Aura Stylist",
+  "appVersion": "1.0.0",
+  "splashDuration": 2000,
+  "enableJavaScriptBridge": true,
+  "enableCaching": true,
+  "enableDebugging": false,
+  "webUrls": {
+    "development": "http://10.0.2.2:3000",
+    "staging": "https://staging.aura-stylist.vercel.app",
+    "production": "https://v0-aura-stylist-agent.vercel.app"
+  },
+  "permissions": {
+    "camera": {
+      "required": true,
+      "description": "Needed for outfit visualization with your photos"
+    },
+    "microphone": {
+      "required": true,
+      "description": "Needed for voice consultation features"
+    },
+    "location": {
+      "required": true,
+      "description": "Needed for weather-based styling and nearby stores"
+    },
+    "storage": {
+      "required": false,
+      "description": "Needed to save outfit photos"
+    }
+  },
+  "features": {
+    "pullToRefresh": true,
+    "offlineMode": true,
+    "nativeShare": true,
+    "imageGallery": true
+  }
+}
